@@ -60,7 +60,7 @@ export const skills = {
     { area: 'cur', h: 'Critical thinking', p: 'I build **smart-contract audit tooling** and **benchmarked blockchains** as first author.' },
     { area: 'learn', h: 'Communication', p: "**Taught three university modules**; talks at GEC'22 and EU workshops." },
     { area: 'cli', h: 'Collaboration', p: 'Worked on **EU proposals that won funding**; co-authored NANCY D3.3.' },
-    { area: 'team', h: 'Problem solving', p: "**3rd** at the Infinitech hackathon, **1st** in UoM's Basic Research Awards." },
+    { area: 'team', h: 'Problem solving', p: "**1st** at Cursor Hackathon Athens, **3rd** at Infinitech, **1st** in UoM's Basic Research Awards." },
     { area: 'lang', h: 'Learning fast', p: `**${s.certs} certificates** and counting, from Cisco networking to Azure cloud and machine learning.` },
   ],
 };
@@ -90,12 +90,18 @@ export const work = {
       pdfs: [{ href: '/docs/michoulis-bsc-thesis-2020-en.pdf', text: 'English' }, { href: '/docs/michoulis-bsc-thesis-2020-el.pdf', text: 'Greek PDF' }] },
   ] as { b: string; span: string; link?: { href: string; text: string }; pdfs?: { href: string; text: string }[] }[],
   awards: [
-    { b: 'DeepMind scholarship', span: 'Aristotle University of Thessaloniki, 2020-2022' },
-    { b: '3rd place, Infinitech Hackathon', span: 'Crowdpolicy, 06/2022' },
+    { b: '1st place, Cursor Hackathon Athens', span: 'Capsula, GWI Athens, 04/2026, ',
+      link: { href: 'https://www.linkedin.com/posts/vasilistsolis_cursor-hackathon-athens-ugcPost-7457042613951627264-DwyB', text: 'results' } },
+    { b: 'Winner, Solana Ideathon Düsseldorf', span: 'Superteam Germany, 03/2026, one of six winners, ',
+      link: { href: 'https://superteam.fun/earn/listing/supertour-germany-dusseldorf-ideathon/winner', text: 'results' } },
+    { b: 'DeepMind scholarship', span: 'Aristotle University of Thessaloniki, 2020-2022, ',
+      link: { href: 'https://dws.csd.auth.gr/en/opportunities/deepmind-scholarships/', text: 'DWS DeepMind scholars' } },
+    { b: '3rd place, Infinitech Hackathon', span: 'Crowdpolicy, 06/2022, ML-Chain team, ',
+      link: { href: 'https://medium.com/the-crowdpolicy-collection-en/the-infinitech-hackathon-was-completed-10438d540fae-10438d540fae', text: 'results' } },
     { b: '1st place, Basic Research Awards 2020-21', span: 'University of Macedonia, for the VerDe dApp' },
     { b: 'Move/Sui Bootcamp Thessaloniki award', span: 'Move Bootcamp Thessaloniki' },
     { b: 'Progress Award', span: 'Greek Ministry of Education, 2015: first in my final-year class at the 1st Lyceum of Kalamaria' },
-  ],
+  ] as { b: string; span: string; link?: { href: string; text: string } }[],
 };
 
 export const research = {
@@ -281,6 +287,8 @@ export const person = {
     { '@type': 'EducationalOccupationalCredential', name: 'MSc Data and Web Science', credentialCategory: 'degree', recognizedBy: { '@type': 'CollegeOrUniversity', name: 'Aristotle University of Thessaloniki' } },
   ],
   award: [
+    '1st place, Cursor Hackathon Athens (04/2026)',
+    'Winner, Solana Ideathon Düsseldorf, Superteam Germany (03/2026)',
     'DeepMind scholarship, Aristotle University of Thessaloniki (2020-2022)',
     '3rd place, Infinitech Hackathon, Crowdpolicy (06/2022)',
     '1st place, Basic Research Awards 2020-21 (University of Macedonia), for the VerDe dApp',
