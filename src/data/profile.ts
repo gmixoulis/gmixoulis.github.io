@@ -90,7 +90,7 @@ export const work = {
       pdfs: [{ href: '/docs/michoulis-bsc-thesis-2020-en.pdf', text: 'English' }, { href: '/docs/michoulis-bsc-thesis-2020-el.pdf', text: 'Greek PDF' }] },
   ] as { b: string; span: string; link?: { href: string; text: string }; pdfs?: { href: string; text: string }[] }[],
   awards: [
-    { b: '1st place, Cursor Hackathon Athens', span: 'Capsula, GWI Athens, 04/2026, ',
+    { b: '1st place, Cursor Hackathon Athens', span: 'Capsula, 04/2026, ',
       link: { href: 'https://www.linkedin.com/posts/vasilistsolis_cursor-hackathon-athens-ugcPost-7457042613951627264-DwyB', text: 'results' } },
     { b: 'Winner, Solana Ideathon Düsseldorf', span: 'Superteam Germany, 03/2026, one of six winners, ',
       link: { href: 'https://superteam.fun/earn/listing/supertour-germany-dusseldorf-ideathon/winner', text: 'results' } },
